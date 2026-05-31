@@ -1,0 +1,101 @@
+MedicineID,Name,Manufacturer,ExpiryDate,StockQty,PriceRs,Category
+MED-001,Panadol,GSK,12/2026,100,150,Painkiller
+MED-002,Brufen,Abbott,11/2027,80,220,Painkiller
+MED-003,Augmentin,GSK,09/2026,60,850,Antibiotic
+MED-004,Flagyl,Sanofi,08/2027,90,180,Antibiotic
+MED-005,Disprin,Bayer,10/2026,120,90,Painkiller
+MED-006,Ponstan,Pfizer,07/2027,75,250,Painkiller
+MED-007,Calpol,GSK,01/2028,110,160,Fever
+MED-008,Risek,Getz Pharma,03/2027,95,420,Antacid
+MED-009,Nexum,PharmEvo,05/2028,70,550,Antacid
+MED-010,Arinac,Abbott,12/2026,85,200,Cold and Flu
+MED-011,Clamoxyl,GSK,11/2027,50,760,Antibiotic
+MED-012,Cac1000,Searle,06/2028,130,300,Supplement
+MED-013,Evion,Martin Dow,09/2027,140,270,Vitamin
+MED-014,Surbex-Z,Abbott,04/2028,100,450,Vitamin
+MED-015,Zyrtec,UCB,02/2027,65,350,Allergy
+MED-016,Loratadine,AGP,07/2028,75,190,Allergy
+MED-017,Montika,Getz Pharma,01/2029,90,480,Allergy
+MED-018,Gaviscon,Reckitt,10/2027,85,600,Antacid
+MED-019,Omrol,SAMI,11/2028,95,390,Antacid
+MED-020,Ciproxin,Bayer,06/2027,55,720,Antibiotic
+MED-021,Velosef,GSK,03/2028,60,890,Antibiotic
+MED-022,Cefspan,AGP,12/2027,70,940,Antibiotic
+MED-023,Amoxil,GSK,09/2028,80,650,Antibiotic
+MED-024,Hydryllin,Searle,05/2027,90,310,Cough Syrup
+MED-025,Bro-Zedex,Wockhardt,02/2028,100,280,Cough Syrup
+MED-026,Actifed,GSK,01/2027,75,260,Cold and Flu
+MED-027,Novidat,Cirin,08/2028,65,700,Antibiotic
+MED-028,Glucophage,Merck,11/2029,85,500,Diabetes
+MED-029,Amaryl,Sanofi,04/2029,70,620,Diabetes
+MED-030,Insulatard,Novo Nordisk,06/2027,40,1800,Diabetes
+MED-031,Concor,Merck,03/2028,95,750,Blood Pressure
+MED-032,Norvasc,Pfizer,10/2028,80,670,Blood Pressure
+MED-033,Cozaar,MSD,12/2027,60,890,Blood Pressure
+MED-034,Cardura,Pfizer,01/2029,50,950,Blood Pressure
+MED-035,Loprin,Highnoon,07/2028,130,120,Blood Thinner
+MED-036,Plavix,Sanofi,05/2029,55,1450,Blood Thinner
+MED-037,Lipitor,Pfizer,08/2028,75,980,Cholesterol
+MED-038,Rovista,Getz Pharma,02/2029,65,890,Cholesterol
+MED-039,Atorlip,SAMI,11/2027,85,720,Cholesterol
+MED-040,Neurobion,Merck,06/2028,140,350,Vitamin
+MED-041,Fefol,Abbott,03/2029,120,210,Supplement
+MED-042,Sangobion,Merck,09/2028,100,330,Supplement
+MED-043,VitaminC,Redoxon,01/2028,150,400,Vitamin
+MED-044,Dicloran,SAMI,04/2027,90,280,Painkiller
+MED-045,Voltaren,Novartis,07/2028,70,500,Painkiller
+MED-046,Tramal,Pfizer,12/2027,45,950,Painkiller
+MED-047,Buscopan,Sanofi,05/2028,85,320,Stomach
+MED-048,Duspatalin,Abbott,08/2029,65,780,Stomach
+MED-049,Imodium,Janssen,10/2027,95,260,Stomach
+MED-050,ORS,Nestle,03/2028,200,80,Hydration
+MED-051,Pedialyte,Abbott,11/2028,120,250,Hydration
+MED-052,Ceclor,Eli Lilly,09/2027,50,880,Antibiotic
+MED-053,Zithromax,Pfizer,06/2028,55,1100,Antibiotic
+MED-054,Klaricid,Abbott,02/2029,45,1250,Antibiotic
+MED-055,Myteka,Getz Pharma,07/2028,75,540,Asthma
+MED-056,Ventolin,GSK,12/2027,65,700,Asthma
+MED-057,Seretide,GSK,05/2029,40,2200,Asthma
+MED-058,Phenergan,Sanofi,04/2028,80,290,Allergy
+MED-059,Telfast,Sanofi,01/2029,60,680,Allergy
+MED-060,Xyzal,UCB,09/2028,70,450,Allergy
+MED-061,Renitec,MSD,06/2029,50,820,Blood Pressure
+MED-062,Tenormin,AstraZeneca,10/2028,65,770,Blood Pressure
+MED-063,Lasix,Sanofi,08/2027,90,310,Diuretic
+MED-064,Spiromide,SAMI,12/2028,70,420,Diuretic
+MED-065,Lexotanil,Roche,11/2027,40,690,Anxiety
+MED-066,Xanax,Pfizer,07/2028,35,980,Anxiety
+MED-067,Valium,Roche,02/2029,45,850,Anxiety
+MED-068,Prozac,Eli Lilly,09/2028,55,1200,Antidepressant
+MED-069,Zoloft,Pfizer,05/2029,50,1350,Antidepressant
+MED-070,Cipralex,Lundbeck,03/2028,60,1450,Antidepressant
+MED-071,Tylenol,J&J,10/2027,130,170,Painkiller
+MED-072,Naproxen,AGP,04/2029,75,340,Painkiller
+MED-073,Ketorol,SAMI,06/2028,65,410,Painkiller
+MED-074,Rapidus,Hilton Pharma,01/2029,85,390,Painkiller
+MED-075,Ansaid,Pfizer,07/2027,55,520,Painkiller
+MED-076,Clarinex,MSD,12/2028,70,600,Allergy
+MED-077,Aerius,Schering,11/2029,60,650,Allergy
+MED-078,Rulid,Sanofi,08/2028,50,980,Antibiotic
+MED-079,Fucidin,LEO Pharma,05/2029,75,560,Skin
+MED-080,Canesten,Bayer,02/2028,85,490,Skin
+MED-081,Betnovate,GSK,06/2027,95,260,Skin
+MED-082,Dermovate,GSK,09/2028,65,720,Skin
+MED-083,Silvazine,AGP,01/2029,55,450,Skin
+MED-084,DeepHeat,Mentholatum,04/2028,70,380,Pain Relief
+MED-085,Strepsils,Reckitt,12/2027,150,200,Throat
+MED-086,Difflam,iNova,10/2028,80,470,Throat
+MED-087,Septran,GSK,03/2029,60,690,Antibiotic
+MED-088,Macrobid,Alvogen,07/2028,45,1150,Antibiotic
+MED-089,Ulsanic,SAMI,02/2029,75,530,Ulcer
+MED-090,Zantac,GSK,11/2027,85,350,Antacid
+MED-091,Pepcid,Johnson & Johnson,09/2028,65,460,Antacid
+MED-092,Daonil,Sanofi,05/2029,70,390,Diabetes
+MED-093,Januvia,MSD,08/2028,50,2600,Diabetes
+MED-094,Galvus,Novartis,01/2029,55,2400,Diabetes
+MED-095,Mixtard,Novo Nordisk,06/2028,35,2100,Diabetes
+MED-096,Becosules,Pfizer,12/2027,120,290,Vitamin
+MED-097,OneADay,Bayer,10/2028,100,850,Supplement
+MED-098,Centrum,Pfizer,04/2029,90,1200,Supplement
+MED-099,Ensure,Abbott,09/2028,60,3200,Nutrition
+MED-100,Glucerna,Abbott,03/2029,50,3500,Nutrition
